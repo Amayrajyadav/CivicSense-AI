@@ -1,0 +1,6 @@
+{
+  "name": "CivicSense AI",
+  "description": "CivicSense AI is a hyperlocal community platform to report, analyze, and track local infrastructure issues powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
